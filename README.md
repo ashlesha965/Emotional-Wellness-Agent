@@ -1,75 +1,73 @@
 # Emotional-Wellness-Agent
 An AI-powered Emotional Wellness Agent that provides personalized emotional support, stress management techniques, mindfulness activities, positive thinking strategies, and daily wellness guidance to help users improve their emotional well-being.
+Emotional Wellness Agent 
+
+An AI-powered Emotional Wellness Agent designed to provide personalized emotional support, stress management techniques, mindfulness activities, positive thinking strategies, and daily wellness guidance.
+
 Emotional Wellness Agent – Your AI-Powered Mental Well-being Companion
 
-An AI-powered Emotional Wellness Agent designed to support individuals in understanding their emotions, managing everyday stress, improving emotional well-being, and developing healthy mental wellness habits.
+An intelligent virtual companion that helps individuals understand their emotions, manage everyday stress, improve emotional well-being, and develop healthy mental wellness habits.
 
 Overview
-
-The Emotional Wellness Agent is an intelligent virtual companion that helps users express their feelings, understand their emotional states, and receive supportive suggestions for improving their emotional well-being.
-
-It aims to provide a safe, friendly, and supportive environment where users can share their thoughts, explore their emotions, and develop positive coping strategies.
+ 
+The Emotional Wellness Agent is an AI-powered virtual assistant that helps users express their feelings, understand their emotional states, and receive supportive suggestions for improving their emotional well-being.
+It provides a friendly and supportive environment where users can share their thoughts, explore their emotions, and develop positive coping strategies.
 
 Key Features
 
-- Emotional Detection: Identifies emotions such as happiness, sadness, anger, anxiety, stress, and frustration from user input.
-
-- AI-Powered Emotional Support: Provides empathetic, supportive, and personalized responses based on the user's emotional state.
-
-- Stress Management: Suggests simple stress-relief techniques, breathing exercises, and relaxation activities.
-
-- Mood Tracking: Helps users monitor their daily moods and understand emotional patterns over time.
-
-- Personalized Wellness Suggestions: Recommends positive activities, mindfulness practices, and self-care routines.
-
-- Positive Motivation: Provides encouraging messages and positive affirmations to improve emotional well-being.
-
-- 24/7 Virtual Companion: Allows users to express their feelings and receive supportive responses whenever they need.
-
-- Privacy and Safety: Encourages a respectful and supportive environment while prioritizing user privacy and emotional safety.
+Emotional Detection: Identifies emotions such as happiness, sadness, anger, anxiety, stress, and frustration.
+AI-Powered Emotional Support: Provides empathetic and personalized responses.
+Stress Management: Suggests breathing exercises and relaxation techniques.
+Mood Tracking: Helps users monitor their daily moods.
+Personalized Wellness Suggestions: Recommends mindfulness and self-care activities.
+Positive Motivation: Provides encouraging messages and positive affirmations.
+24/7 Virtual Companion: Offers emotional support whenever users need it.
+Privacy and Safety: Promotes a respectful and supportive environment.
 
 Tech Stack
 
-- Programming Language: Python
+- Cloud Platform: IBM Cloud
+- AI Platform: IBM watsonx
+- AI Agent Development: IBM watsonx Orchestrate
+- Programming Language: Python (if implemented)
 - AI/NLP: Natural Language Processing
-- Frontend: Web-based User Interface
-- Backend: Python
-- AI Integration: AI-powered conversational system
+- Backend: IBM Cloud
 - Development Platform: GitHub
-
+- User Interaction: AI-powered conversational interface
+  
 Repository Contents
 
-- "README.md" – Project overview and setup notes.
-- "app.py" – Main application file.
-- "agent/" – Emotional Wellness Agent logic and conversation handling.
-- "models/" – Emotion detection model files (if implemented).
-- "requirements.txt" – Required Python libraries.
-- "static/" – CSS, images, and other frontend assets.
-- "templates/" – HTML templates for the user interface.
-- "data/" – Sample or supporting datasets (if applicable).
+- IBM Cloud – Cloud platform used for project development and deployment.
+- IBM watsonx Orchestrate – AI agent development and orchestration.
+- Emotional Wellness Agent – AI-powered emotional support agent.
+- AI Integration – Intelligent conversational support.
+- Cloud Deployment – Project deployment using IBM Cloud.
+- Documentation – Project overview, features, and implementation details.
 
-Safety & Verification Note
-
+ Safety & Verification Note
+     
 The Emotional Wellness Agent is designed for emotional support, self-reflection, and general wellness guidance.
-
 It is not a replacement for professional mental health care, medical diagnosis, or therapy.
-
-The agent should not diagnose mental health conditions or provide medical treatment. Users experiencing severe emotional distress or thoughts of self-harm should be encouraged to contact qualified mental health professionals or appropriate emergency support services.
-
-User privacy and responsible AI practices should be maintained throughout the development and implementation of this project.
+Users experiencing severe emotional distress or thoughts of self-harm should be encouraged to contact qualified mental health professionals or emergency support services.
 
 Future Enhancements
+   
+- Advanced Emotion Recognition
+- Voice-Based Emotional Interaction
+- Personalized Mood Tracking
+- Multilingual Emotional Support
+- Daily Wellness Reminders
+- AI-Based Personalized Suggestions
+- Mindfulness and Meditation Activities
+- Improved User Experience
+- Enhanced Privacy and Security
 
-- Advanced emotion recognition.
-- Voice-based emotional interaction.
-- Personalized mood analytics dashboard.
-- Multilingual emotional support.
-- Daily wellness reminders.
-- Integration with mindfulness and meditation activities.
+ Author Details
 
-Author
-
-- Name: [Ashlesha Bibhishan Fusate]
-- Project: Emotional Wellness Agent
+- Name: Ashlesha Bibhishan Fusate
+- Project Title: Mental Health Awareness Emotional Wellness Agent
 - Domain: Healthcare & Mental Wellness
-- Program: Electronics & Telecommunication Engineering, KDK College of Engineering Nagpur
+- Program: Electronics & Telecommunication Engineering
+- College: KDK College of Engineering, Nagpur
+- Technology Used: IBM Cloud
+  
