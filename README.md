@@ -15,15 +15,15 @@ It provides a friendly and supportive environment where users can share their th
 
 Key Features
 
-Emotional Detection: Identifies emotions such as happiness, sadness, anger, anxiety, stress, and frustration.
-AI-Powered Emotional Support: Provides empathetic and personalized responses.
-Stress Management: Suggests breathing exercises and relaxation techniques.
-Mood Tracking: Helps users monitor their daily moods.
-Personalized Wellness Suggestions: Recommends mindfulness and self-care activities.
-Positive Motivation: Provides encouraging messages and positive affirmations.
-24/7 Virtual Companion: Offers emotional support whenever users need it.
-Privacy and Safety: Promotes a respectful and supportive environment.
-
+- Emotional Detection: Identifies emotions such as happiness, sadness, anger, anxiety, stress, and frustration from user input.
+- AI-Powered Emotional Support: Provides empathetic, supportive, and personalized responses based on the user's emotional state.
+- Stress Management: Suggests simple stress-relief techniques, breathing exercises, and relaxation activities.
+- Mood Tracking: Helps users monitor their daily moods and understand emotional patterns over time.
+- Personalized Wellness Suggestions: Recommends positive activities, mindfulness practices, and self-care routines.
+- Positive Motivation: Provides encouraging messages and positive affirmations to improve emotional well-being.
+- 24/7 Virtual Companion: Allows users to express their feelings and receive supportive responses whenever they need.
+- Privacy and Safety: Encourages a respectful and supportive environment while prioritizing user privacy and emotional safety.
+  
 Tech Stack
 
 - Cloud Platform: IBM Cloud
